@@ -35,50 +35,50 @@ binaries built with R version prior to 3.5
 * [Windows 32- and 64-bit binary](uploads/bc5a471bf8a9c23acae07f3fce135822/gdxrrw_1.0.4.zip)
 
 GDXRRW 1.0.2, 19 Oct 2016:
-* Source Package
-* Linux 64-bit binary
-* OS X 64-bit binary
-* Windows 32- and 64-bit binary
+* [Source Package](uploads/56be57a0735d005e59bc033b37664088/gdxrrw_1.0.2.tar.gz)
+* [Linux 64-bit binary](uploads/978cf7ef786a72941121a0bdb2baa761/gdxrrw_1.0.2_r_x86_64-redhat-linux-gnu.tar.gz)
+* [OS X 64-bit binary](uploads/d89a7ae715bcaf6fd2e244c47644d3af/gdxrrw_1.0.2.tgz)
+* [Windows 32- and 64-bit binary](uploads/9f566c2dd030d4280f681d4d0672b8d9/gdxrrw_1.0.2.zip)
 
 GDXRRW 0.5.4, 20 Apr 2015:
-* Source Package
-* Linux 64-bit binary
-* OS X 64-bit binary
-* Windows 32- and 64-bit binary
+* [Source Package](uploads/e63a471379fb27d92a05369d3bc78916/gdxrrw_0.5.4.tar.gz)
+* [Linux 64-bit binary](uploads/9e6eeea409eadc15adf109ddebc28c80/gdxrrw_0.5.4_r_x86_64-redhat-linux-gnu.tar.gz)
+* [OS X 64-bit binary](uploads/763309418fef7ed14681a92ae93aa625/gdxrrw_0.5.4.tgz)
+* [Windows 32- and 64-bit binary](uploads/55a04320412a1049408a2f903c35fd8f/gdxrrw_0.5.4.zip)
 
 GDXRRW 0.5.1, 28 Jan 2015:
-* Source Package
-* Linux 64-bit binary
-* OS X 64-bit binary
-* Windows 32- and 64-bit binary
+* [Source Package](uploads/90d6a7cfb30a54c9b457adf5420179ad/gdxrrw_0.5.1.tar.gz)
+* [Linux 64-bit binary](uploads/5e6f275c76e1c4e575c838c1b4dc572e/gdxrrw_0.5.1_r_x86_64-redhat-linux-gnu.tar.gz)
+* [OS X 64-bit binary](uploads/6e0233ab14d19c0fc81165d5fd5d7840/gdxrrw_0.5.1.tgz)
+* [Windows 32- and 64-bit binary](uploads/18138d72e300763cdcaa61c06be686e8/gdxrrw_0.5.1.zip)
 
 GDXRRW 0.2.0, 18 Oct 2012:
-* Source Package
-* Linux 64-bit binary
-* OS X 64-bit binary
-* Windows 32- and 64-bit binary
+* [Source Package](uploads/610ff88a089b5576133221b6381da5a1/gdxrrw_0.2.0.tar.gz)
+* [Linux 64-bit binary](uploads/a6013787160e78d59dbfb01dd783992b/gdxrrw_0.2.0_r_x86_64-redhat-linux-gnu.tar.gz)
+* [OS X 64-bit binary](uploads/45912f581831ac61bbd04c2a4d98b0df/gdxrrw_0.2.0.tgz)
+* [Windows 32- and 64-bit binary](uploads/4b1db6a6aec27e8b2c3235d2dd8419f8/gdxrrw_0.2.0.zip)
 
 GDXRRW 0.0-4, 2 Jul 2012:
-* Source Package
-* Linux 64-bit binary
-* OS X 64-bit binary
-* Windows 32- and 64-bit binary
+* [Source Package](uploads/37f084070849227cccd2c5b8f737c293/gdxrrw_0.0-4.tar.gz)
+* [Linux 64-bit binary](uploads/7b2026ae249b829c41f4274f592f4afe/gdxrrw_0.0-4_r_x86_64-redhat-linux-gnu.tar.gz)
+* [OS X 64-bit binary](uploads/2f5f4b82a006137c5cef498adcd0dd3b/gdxrrw_0.0-4.tgz)
+* [Windows 32- and 64-bit binary](uploads/1d503eca2af3579841460067a99cb2ac/gdxrrw_0.0-4.zip)
 
 GDXRRW 0.0-3, 2 Nov 2011:
-* Linux 64-bit binary
-* OS X fat binary
-* Windows 32- and 64-bit binary
+* [Linux 64-bit binary](uploads/6ee0bd3e5b3ae6c3e65c28214bc7227f/gdxrrw_0.0-3_r_x86_64-redhat-linux-gnu.tar.gz)
+* [OS X fat binary](uploads/43103ec240f37473310c31ff1909c076/gdxrrw_0.0-3.tgz)
+* [Windows 32- and 64-bit binary](uploads/f15dc2d52dc3e714400cbfcdd21ad5e8/gdxrrw_0.0-3.zip)
 
 GDXRRW 0.0-2, 16 Aug 2011:
-* Linux 64-bit binary
-* OS X fat binary
-* Windows 32- and 64-bit binary
+* [Linux 64-bit binary](uploads/46a2df23d71f65dab672548a825d421f/gdxrrw_0.0-2_r_x86_64-redhat-linux-gnu.tar.gz)
+* [OS X fat binary](uploads/e8a2f60d5310d80ef1aee41ceeab044c/gdxrrw_0.0-2.tgz)
+* [Windows 32- and 64-bit binary](uploads/a0ee7e51e9abb7cfb530fa852b58d554/gdxrrw_0.0-2.zip)
 
 GDXRRW 0.0-1, 2 Aug 2011:
 Initial alpha release
-* Linux 64-bit binary
-* OS X fat binary
-* Windows 32- and 64-bit binary
+* [Linux 64-bit binary](uploads/fcb9930dd6f309ea41b4dfcf89e2635f/gdxrrw_0.0-1_r_x86_64-redhat-linux-gnu.tar.gz)
+* [OS X fat binary](uploads/d43a729e9d251d25cde956f6ea631c59/gdxrrw_0.0-1.tgz)
+* [Windows 32- and 64-bit binary](uploads/af395155c413aadcc8e2fcbf2320fa56/gdxrrw_0.0-1.zip)
 
 # Package installation
 The preferred way to install GDXRRW is using devtools package. Devtools can be installed by running the following command in R.
