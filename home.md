@@ -1,7 +1,7 @@
 # GDXRRW #
 
 ## Package Versions
-GDXRRW 1.0.10, 02 April 2021:
+GDXRRW 1.0.10, 2 April 2021:
 built by R 4.0.5
 * [Source Package](https://s3.amazonaws.com/gamsfiles.gams.com/gdxrrw/v1.0.10/gdxrrw_1.0.10.tar.gz)
 * [Linux 64-bit binary](https://s3.amazonaws.com/gamsfiles.gams.com/gdxrrw/v1.0.10/gdxrrw_1.0.10_R_x86_64-pc-linux-gnu.tar.gz)
